@@ -1,7 +1,7 @@
 import { Box, Container, CssBaseline, Typography } from '@mui/material'
 import ProductCard from './components/ProductCard'
 
-const products = [
+const services = [
   { 
     id: 1,
     title: 'Окрашивание волос', 
@@ -52,12 +52,12 @@ export default function App() {
           </Typography>
 
           <Box sx={{ display: 'flex', gap: 3, flexWrap: 'wrap', justifyContent: 'center' }}>
-            {products.map((product) => (
+            {services.map((service) => (
               <ProductCard
-                key={product.id}
-                title={product.title}
-                description={product.description}
-                price={product.price}
+                key={service.id}
+                title={service.title}
+                description={service.description}
+                price={service.price}
               />
             ))}
           </Box>
