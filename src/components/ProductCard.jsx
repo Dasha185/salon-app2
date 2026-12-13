@@ -10,8 +10,7 @@ export default function ProductCard({ title, description, price }) {
         bgcolor: '#4a2c2a',
         border: '1px solid rgba(217, 167, 167, 0.25)',
         borderRadius: 0,
-        boxShadow: '0 6px 18px rgba(0,0,0,0.25)',
-        transition: 'transform 0.2s, border-color 0.2s',
+        boxShadow: '0 6px 18px rgba(0,0,0,0.25)'
       }}
     >
       <CardContent>
